@@ -173,7 +173,3 @@ The platform uses a **custom-trained YOLOv8 model** for real-time skin condition
 This project is licensed under the **MIT License**.
 
 ---
-
-## 👤 Author
-
-**Saif Ul Rehman** — *Full-stack Developer*
